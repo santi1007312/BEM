@@ -1,0 +1,36 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="styles3.css">
+</head>
+<body>
+  <form class="contact-form">
+    <h2 class="contact-form_title">Contáctanos</h2>
+    <p class="contact-form_description">Envíanos un mensaje y te responderemos lo antes posible.</p>
+  
+    <div class="contact-form_group">
+      <label for="name" class="contact-form_label">Nombre:</label>
+      <input type="text" id="name" name="user_name" class="contact-form_input" required>
+    </div>
+  
+    <div class="contact-form_group">
+      <label for="email" class="contact-form_label">Correo Electrónico:</label>
+      <input type="email" id="email" name="user_email" class="contact-form_input" required>
+    </div>
+  
+    <div class="contact-form_group">
+      <label for="subject" class="contact-form_label">Asunto:</label>
+      <input type="text" id="subject" name="user_subject" class="contact-form_input">
+    </div>
+  
+    <div class="contact-form_group">
+      <label for="message" class="contact-form_label">Mensaje:</label>
+      <textarea id="message" name="user_message" class="contact-form_textarea" rows="5" required></textarea>
+    </div>
+  
+    <button type="submit" class="contact-form_button contact-form_button--submit">Enviar Mensaje</button>
+  </form>
+</body>
+</html>

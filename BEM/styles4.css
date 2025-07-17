@@ -1,0 +1,75 @@
+.lista-tareas{
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  max-width: 450px;
+  margin: 30px auto; /* Centra el componente */
+  font-family: Arial, sans-serif;
+}
+
+.lista-tareas_title{
+  text-align: center;
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-size: 2em;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+}
+
+.lista-tareas_item{
+  display: inline;
+  align-items: center;/* Centra verticalmente los elementos */
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+  border-bottom: none;
+}
+
+.lista-tareas_item-completed{
+  text-decoration: line-through;
+  color: #e0e0e0;
+}
+
+.lista-tareas_checkbox{
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.lista-tareas_label{
+  font-size: 1.1rem;
+  color: #444;
+  cursor: pointer;
+}
+
+.lista-tareas_button{
+  background-color: #dc3545; /* Rojo para eliminar */
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85em;
+  margin-left: 10px; /* Espacio a la izquierda del botón */
+}
+
+.lista-tareas_button:hover {
+  background-color: #c82333;
+}
+
+.lista-tareas_añadir-lista{
+  margin-top: 25px;
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}
+
+.lista-tareas_input-add{
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1em;
+  margin-right: 10px;
+  box-sizing: border-box;
+}
+

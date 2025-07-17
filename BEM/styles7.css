@@ -1,0 +1,90 @@
+.data-table {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+  max-width: 900px; /* Ancho máximo para la tabla */
+  margin: 40px auto; /* Centra el componente */
+  font-family: Arial, sans-serif;
+}
+
+/* Elemento: data-table__title */
+.data-table__title {
+  text-align: center;
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 2em;
+}
+
+/* Elemento: data-table__description */
+.data-table__description {
+  text-align: center;
+  color: #666;
+  font-size: 0.95em;
+  margin-bottom: 25px;
+  line-height: 1.4;
+}
+
+.data-table__table {
+  width: 100%; /* La tabla ocupa todo el ancho de su contenedor */
+  min-width: 700px; /* Ancho mínimo para la tabla para evitar que se vea muy comprimida */
+}
+
+/* Elemento: data-table__header */
+.data-table__header {
+  background-color: #f2f2f2;
+}
+
+/* Elemento: data-table__row */
+.data-table__row {
+  border-bottom: 1px solid #eee;
+}
+
+.data-table__row:last-child {
+  border-bottom: none; /* No hay borde inferior en la última fila */
+}
+
+/* Elemento: data-table__heading */
+.data-table__heading {
+  padding: 12px 15px;
+  text-align: left;
+  font-weight: bold;
+  color: #555;
+  font-size: 0.95em;
+}
+
+/* Modificador: data-table__heading--numeric */
+.data-table__heading--numeric {
+  text-align: right; /* Alinea los encabezados numéricos a la derecha */
+}
+
+/* Elemento: data-table__cell */
+.data-table__cell {
+  padding: 10px 15px;
+  color: #444;
+  font-size: 0.9em;
+  line-height: 1.4;
+}
+
+/* Modificador: data-table__cell--numeric */
+.data-table__cell--numeric {
+  text-align: right; /* Alinea las celdas numéricas a la derecha */
+}
+
+/* Modificadores para el estado de la celda (ejemplos) */
+.data-table__cell--status-shipped {
+  color: #28a745; /* Verde para enviado */
+  font-weight: bold;
+}
+
+.data-table__cell--status-pending {
+  color: #ffc107; /* Naranja para pendiente */
+  font-weight: bold;
+}
+
+.data-table__cell--status-delivered {
+  color: #17a2b8; /* Azul claro para entregado */
+  font-weight: bold;
+}

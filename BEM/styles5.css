@@ -1,0 +1,85 @@
+/* Bloque: image-gallery */
+.image-gallery {
+  background-color: #f8f8f8;
+  padding: 40px 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  max-width: 1200px; /* Ancho máximo para la galería */
+  margin: 40px auto; /* Centra el componente */
+  font-family: Arial, sans-serif;
+  text-align: center; /* Centra los títulos y descripciones */
+}
+
+/* Elemento: image-gallery__title */
+.image-gallery__title {
+  color: #333;
+  font-size: 2.5em;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+/* Elemento: image-gallery__description */
+.image-gallery__description {
+  color: #666;
+  font-size: 1.1em;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+/* Elemento: image-gallery__grid */
+.image-gallery__grid {
+  display: grid; /* Utiliza Grid para la disposición de las imágenes */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Columnas responsivas */
+  gap: 20px; /* Espacio entre las imágenes */
+  margin-bottom: 30px;
+}
+
+/* Elemento: image-gallery__item */
+.image-gallery__item {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden; /* Asegura que la imagen no se desborde del borde redondeado */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-gallery__item:hover {
+  transform: translateY(-5px); /* Pequeño efecto de elevación al pasar el ratón */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Elemento: image-gallery__image */
+.image-gallery__image {
+  width: 100%;
+  height: 200px; /* Altura fija para todas las imágenes */
+  object-fit: cover; /* Recorta la imagen para que cubra el área sin distorsionarse */
+  display: block; /* Elimina el espacio extra debajo de las imágenes */
+}
+
+/* Elemento: image-gallery__caption */
+.image-gallery__caption {
+  padding: 15px;
+  font-size: 0.95em;
+  color: #555;
+  background-color: #fff;
+  text-align: left; /* Alinea la descripción a la izquierda */
+  border-top: 1px solid #f0f0f0;
+}
+
+/* Elemento: image-gallery__button */
+.image-gallery__button {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: inline-block; /* Permite que el botón se centre con text-align: center en el padre */
+}
+
+.image-gallery__button:hover {
+  background-color: #0056b3;
+}

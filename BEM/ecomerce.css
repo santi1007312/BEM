@@ -1,0 +1,381 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* UTILIDADES / GLOBALES (BEM para algunos) */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    /* Para centrar contenedores */
+    overflow: hidden; /* Clearfix para flotados */
+}
+
+.button {
+    display: inline-block; /* Para que parezca un botón con padding */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.button--primary {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.button--primary:hover {
+    background-color: #0056b3;
+}
+
+.button--secondary {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.button--secondary:hover {
+    background-color: #545b62;
+}
+
+
+/* --- BLOQUE: HEADER --- */
+.header {
+    background-color: #fff;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header_container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden; /* Clearfix */
+}
+
+.header_logo-link {
+    float: left; /* Flotamos el logo a la izquierda */
+    display: block; /* Para poder darle márgenes si es necesario */
+}
+
+.header_logo {
+    height: 40px; /* Ajusta el tamaño del logo */
+    width: auto;
+    vertical-align: middle; /* Para alinear con texto si hubiera */
+}
+
+.header_nav {
+    float: left; /* Flotamos la navegación */
+    margin-left: 20px;
+}
+
+.header_nav-list {
+    display: inline-block; /* Para que la lista fluya con el nav */
+    vertical-align: middle;
+}
+
+.header_nav-item {
+    display: inline-block; /* Para que los items de la lista estén en línea */
+    margin-right: 15px;
+}
+
+.header_nav-item:last-child {
+    margin-right: 0;
+}
+
+.header_nav-link {
+    color: #555;
+    font-weight: bold;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.header_nav-link:hover {
+    color: #007bff;
+}
+
+.header_actions {
+    float: right; /* Flotamos las acciones a la derecha */
+}
+
+.header_action-button {
+    display: inline-block;
+    margin-left: 10px;
+    padding: 8px 12px;
+    background-color: #f0f0f0;
+    border-radius: 4px;
+    color: #333;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease;
+}
+
+.header_action-button:hover {
+    background-color: #e0e0e0;
+}
+
+/* --- BLOQUE: HERO --- */
+.hero {
+    background-color: #e9ecef;
+    color: #333;
+    padding: 80px 0;
+    text-align: center;
+    background-image: url('../images/hero-bg.jpg'); /* Asegúrate de tener esta imagen */
+    background-size: cover;
+    background-position: center;
+    color: #fff; /* Para texto sobre imagen oscura */
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.hero_container {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero_title {
+    font-size: 2.8em;
+    margin-bottom: 20px;
+}
+
+.hero_subtitle {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.hero_cta-button {
+    font-size: 1.1em;
+    padding: 12px 25px;
+}
+
+/* --- BLOQUE: PRODUCT-GRID --- */
+.product-grid {
+    padding: 50px 0;
+}
+
+.product-grid_container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center; /* Para centrar los inline-block */
+    overflow: hidden; /* Clearfix para los product-card flotantes */
+}
+
+.product-grid_title {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+/* --- BLOQUE: PRODUCT-CARD --- */
+.product-card {
+    display: inline-block; /* Para que las tarjetas fluyan una al lado de la otra */
+    vertical-align: top; /* Para alinear en la parte superior si tienen diferentes alturas */
+    width: 23%; /* Aproximadamente 4 por fila con un poco de margen */
+    margin: 1%; /* Margen entre tarjetas */
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: left; /* Contenido interno alineado a la izquierda */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card_link {
+    display: block; /* Para que todo el contenido sea clickeable */
+    color: inherit;
+}
+
+.product-card_image {
+    width: 100%;
+    height: 180px; /* Altura fija para las imágenes */
+    object-fit: cover; /* Asegura que la imagen cubra el espacio */
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.product-card_title {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+    height: 2.6em; /* Altura fija para dos líneas de título */
+    overflow: hidden;
+}
+
+.product-card_description {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 15px;
+    height: 3.2em; /* Altura fija para descripción */
+    overflow: hidden;
+}
+
+.product-card_price {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 15px;
+}
+
+.product-card_price--old {
+    font-size: 1em;
+    color: #999;
+    text-decoration: line-through;
+    margin-right: 5px;
+}
+
+.product-card_price--current {
+    color: #dc3545; /* Color para precios de oferta */
+}
+
+.product-card_add-to-cart {
+    width: 100%;
+}
+
+/* Modificador para tarjetas destacadas */
+.product-card--featured {
+    border-color: #dc3545;
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.2);
+}
+
+
+/* --- BLOQUE: CTA-BANNER --- */
+.cta-banner {
+    background-color: #343a40;
+    color: #fff;
+    padding: 60px 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.cta-banner_container {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cta-banner_title {
+    font-size: 2.2em;
+    margin-bottom: 20px;
+}
+
+.cta-banner_text {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+.cta-banner_form {
+    display: inline-block; /* Para centrar el formulario */
+}
+
+.cta-banner_input {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 5px;
+    width: 300px; /* Ancho fijo para el input */
+    margin-right: 10px;
+    vertical-align: middle; /* Para alinear con el botón */
+}
+
+.cta-banner_button {
+    padding: 12px 25px;
+    vertical-align: middle; /* Para alinear con el input */
+}
+
+/* --- BLOQUE: FOOTER --- */
+.footer {
+    background-color: #222;
+    color: #eee;
+    padding: 40px 0 20px;
+    margin-top: 50px;
+}
+
+.footer_container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden; /* Clearfix */
+}
+
+.footer_column {
+    float: left; /* Para columnas en línea */
+    width: 33.33%; /* Tres columnas */
+    padding: 0 15px;
+    margin-bottom: 30px; /* Espacio para móviles o si las columnas se apilan */
+}
+
+.footer_heading {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: #007bff;
+}
+
+.footer_list {
+    list-style: none;
+}
+
+.footer_list-item {
+    margin-bottom: 10px;
+}
+
+.footer_link {
+    color: #ccc;
+    transition: color 0.3s ease;
+}
+
+.footer_link:hover {
+    color: #fff;
+}
+
+.footer_social-list {
+    list-style: none;
+}
+
+.footer_social-item {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.footer_social-link {
+    font-size: 1.1em;
+    color: #fff;
+    /* Aquí podrías añadir iconos o colores específicos para cada red */
+}
+
+.footer_bottom {
+    clear: both; /* Limpia los flotados de las columnas */
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+}
+
+.footer_copyright {
+    font-size: 0.9em;
+    color: #aaa;
+}

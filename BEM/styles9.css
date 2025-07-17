@@ -1,0 +1,75 @@
+.tabs-component {
+  background-color: #f8f8f8;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 700px;
+  margin: 40px auto; /* Centra el componente */
+  font-family: Arial, sans-serif;
+}
+
+.tabs-component__header {
+  background-color: #e9ecef;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: center; /* Centra los botones de las pestañas */
+  padding-top: 5px; /* Pequeño padding para alinear visualmente */
+}
+
+/* Elemento: tabs-component__tab */
+.tabs-component__tab {
+  background-color: transparent;
+  border: none;
+  border-bottom: 3px solid transparent; /* Borde inferior transparente por defecto */
+  padding: 12px 20px;
+  font-size: 1.1em;
+  font-weight: normal;
+  color: #555;
+  cursor: pointer;
+  transition: color 0.3s ease, border-color 0.3s ease;
+  display: inline-block; /* Permite que los botones se coloquen en línea */
+  margin: 0 2px -1px 2px; /* Margen horizontal y negativo para "subir" la pestaña activa */
+}
+
+.tabs-component__tab:hover {
+  color: #007bff;
+  border-color: #a0cbf7; /* Color de resaltado al pasar el ratón */
+}
+
+/* Modificador: tabs-component__tab--active */
+.tabs-component__tab--active {
+  color: #007bff;
+  font-weight: bold;
+  border-color: #007bff; /* Color distintivo para la pestaña activa */
+  background-color: #f8f8f8; /* Fondo que coincide con el panel para un efecto "continuo" */
+  cursor: default; /* Cambia el cursor para indicar que no es clicable */
+}
+
+/* Elemento: tabs-component__content */
+.tabs-component__content {
+  padding: 20px;
+}
+
+/* Elemento: tabs-component__pane */
+.tabs-component__pane {
+  display: none; /* Por defecto, todos los paneles están ocultos */
+}
+
+/* Modificador: tabs-component__pane--active */
+.tabs-component__pane--active {
+  display: block; /* Muestra solo el panel activo */
+}
+
+/* Elemento: tabs-component__pane-title */
+.tabs-component__pane-title {
+  font-size: 1.8em;
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+/* Elemento: tabs-component__pane-text */
+.tabs-component__pane-text {
+  font-size: 1em;
+  color: #666;
+  line-height: 1.6;
+}

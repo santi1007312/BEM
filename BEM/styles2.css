@@ -1,0 +1,37 @@
+.main-nav {
+  background-color: #333; /* Fondo oscuro para el menú */
+  padding: 10px 0; /* Relleno superior e inferior */
+  font-family: Arial, sans-serif;
+}
+
+.main-nav_list {
+  margin: 0; /* Elimina el margen predeterminado */
+  padding: 0; /* Elimina el relleno predeterminado */
+  text-align: center; /* Centra los elementos del menú */
+}
+
+.main-nav_item {
+  display: inline-block; /* Hace que los elementos de la lista se muestren en línea */
+  margin: 0 15px; /* Espacio horizontal entre los ítems */
+  vertical-align: top; /* Para alinear los items si alguno se envuelve en varias líneas */
+}
+
+.main-nav_link {
+  text-decoration: none; /* Elimina el subrayado de los enlaces */
+  color: #fff; /* Color de texto blanco */
+  font-size: 1.1em;
+  padding: 5px 0; /* Relleno para hacer clic más fácil */
+  transition: color 0.3s ease; /* Transición suave al pasar el ratón */
+  display: block; /* Para que el padding funcione correctamente */
+  /* Por defecto, el texto se envolverá dentro del espacio disponible del enlace */
+}
+
+.main-nav_link:hover {
+  color: #007bff; /* Cambia de color al pasar el ratón */
+}
+
+.main-nav_link--active {
+  color: #007bff; /* Color para el enlace activo */
+  font-weight: bold; /* Texto en negrita para el enlace activo */
+  border-bottom: 2px solid #007bff; /* Subrayado para el enlace activo */
+}

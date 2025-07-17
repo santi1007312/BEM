@@ -1,0 +1,60 @@
+.product-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  width: 300px; /* Ancho fijo para la tarjeta */
+  margin: 16px; /* Espacio alrededor de la tarjeta */
+  font-family: Arial, sans-serif; /* Fuente base */
+}
+
+.product-card_image {
+  width: 100%; /* La imagen ocupa todo el ancho de su contenedor */
+  height: 200px; /* Altura fija para mantener consistencia */
+  display: block; /* Elimina el espacio extra debajo de las imágenes */
+  object-fit: cover; /* Recorta la imagen para que cubra el área sin distorsionarse */
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.product-card_content {
+  padding: 16px;
+}
+
+.product-card_title {
+  font-size: 1.5em;
+  margin-top: 0; /* Elimina el margen superior predeterminado */
+  margin-bottom: 8px;
+  color: #333;
+  line-height: 1.2; /* Mejora la legibilidad */
+}
+
+.product-card_description {
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.product-card_price {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #007bff; /* Un color distintivo para el precio */
+  margin-bottom: 16px;
+}
+
+.product-card_button {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  width: 100%; /* El botón ocupa todo el ancho disponible */
+  display: block; /* Asegura que el botón ocupe su propia línea */
+  text-align: center; /* Centra el texto del botón */
+}
+
+.product-card__button:hover {
+  background-color: #0056b3;
+}

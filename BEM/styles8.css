@@ -1,0 +1,74 @@
+.main-footer {
+  background-color: #222; /* Fondo oscuro para el pie de página */
+  color: #f8f8f8; /* Color de texto claro */
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  text-align: center; /* Centra el contenido general */
+  border-top: 5px solid #007bff; /* Un borde superior distintivo */
+}
+
+/* Elemento: main-footer__section */
+.main-footer__section {
+  margin-bottom: 30px; /* Espacio entre secciones */
+  display: inline-block; /* Permite que las secciones se coloquen una al lado de la otra si hay espacio */
+  vertical-align: top; /* Alinea las secciones en la parte superior */
+  width: 30%; /* Cada sección ocupa aproximadamente un tercio del ancho */
+  max-width: 300px; /* Ancho máximo para cada sección */
+  padding: 0 15px; /* Espacio interno para evitar que el contenido toque los bordes */
+  box-sizing: border-box; /* Incluye padding y border en el ancho total */
+}
+
+
+/* Elemento: main-footer__heading */
+.main-footer__heading {
+  font-size: 1.4em;
+  color: #007bff; /* Color distintivo para los encabezados */
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+/* Elemento: main-footer__text */
+.main-footer__text {
+  font-size: 0.95em;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+/* Elemento: main-footer__list */
+.main-footer__list {
+  list-style: none; /* Elimina los puntos de la lista */
+  margin: 0;
+  padding: 0;
+}
+
+/* Elemento: main-footer__item */
+.main-footer__item {
+  margin-bottom: 8px; /* Espacio entre los elementos de la lista */
+}
+
+/* Elemento: main-footer__link */
+.main-footer__link {
+  text-decoration: none; /* Elimina el subrayado de los enlaces */
+  color: #f8f8f8;
+  font-size: 0.95em;
+  transition: color 0.3s ease;
+}
+
+.main-footer__link:hover {
+  color: #007bff; /* Cambio de color al pasar el ratón */
+}
+
+/* Elemento: main-footer__bottom */
+.main-footer__bottom {
+  border-top: 1px solid #444; /* Línea divisoria para la parte inferior */
+  padding-top: 20px;
+  margin-top: 20px;
+}
+
+/* Elemento: main-footer__copyright */
+.main-footer__copyright {
+  font-size: 0.85em;
+  color: #aaa;
+  margin: 0; /* Elimina márgenes predeterminados */
+}
